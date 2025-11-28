@@ -5,13 +5,12 @@ import { HiShoppingBag } from "react-icons/hi2";
 import { IoMdSearch } from "react-icons/io";
 import { IoIosArrowDown } from "react-icons/io";
 
-
 function Header() {
   const navItems = [
     {
       title: "Collection",
       path: "/",
-      icon: <IoIosArrowDown/>
+      icon: <IoIosArrowDown />,
     },
     {
       title: "About",
@@ -20,6 +19,10 @@ function Header() {
     {
       title: "Shop",
       path: "/shop",
+    },
+    {
+      title: "Contact",
+      path: "/contact",
     },
   ];
   return (
@@ -32,7 +35,9 @@ function Header() {
           {navItems.map((val, i) => {
             return (
               <Link key={i} to={val.path} className="uppercase">
-                <div className="flex gap-1 items-center ">{val.title}  {val.icon}</div>
+                <div className="flex gap-1 items-center ">
+                  {val.title} {val.icon}
+                </div>
               </Link>
             );
           })}
